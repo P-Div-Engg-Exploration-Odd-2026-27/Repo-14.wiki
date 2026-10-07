@@ -25,3 +25,23 @@ Processing: Microcontroller such as Arduino
 Output: Speaker, LED lights, and display
 Power: Battery or power adapter
 Body: Robot frame, head, and movable parts
+
+        ┌──────────────────┐
+        │     SENSORS      │
+        │  Motion/Distance │
+        └────────┬─────────┘
+                 ↓
+        ┌──────────────────┐
+        │  MICROCONTROLLER │
+        │     Arduino      │
+        └───────┬──────────┘
+                ↓
+       ┌────────┼─────────┐
+       ↓        ↓         ↓
+   SPEAKER     LED      DISPLAY
+   Greeting   Lights    Information
+       
+        ┌──────────────────┐
+        │   POWER SUPPLY   │
+        │ Battery/Adapter  │
+        └──────────────────┘
