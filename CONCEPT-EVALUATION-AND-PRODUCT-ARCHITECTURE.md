@@ -26,3 +26,19 @@
 
 
 # 5.2 Selected Design
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 5.3 Product Architecture
