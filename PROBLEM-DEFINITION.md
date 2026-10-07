@@ -45,18 +45,31 @@ Give clear voice or display messages.
 
 # 3.3 Identifying Client's Objectives
 1.Automatically welcome visitors
+
 2.Detect when a person approaches
+
 3.Give a clear voice greeting
+
 4.Provide basic information and directions
+
 5.Have a simple and attractive design
+
 6.Be easy to operate and maintain
+
 7.Be safe around children and adults
+
 8.Use low-cost and easily available componenets
+
 9.Consume less power
-10.Be compact,lightweight,and easy to move.
+
+10.Be compact,lightweight,and easy to move
+
 11.Provide clear audio or display messages
+
 12.Work reliably for long periods
+
 13.Be suitable for indoor use
+
 14.Make visitors feel comfortable and welcomed
 
 
