@@ -25,7 +25,7 @@
 | What is the size of the motor? | Standard BO motor size | | | Yes |
 
 
-#3.2 Basic survey and requirement
+# 3.2 Basic survey and requirement
 Basic Survey
 
 A basic survey was conducted among students, teachers, visitors, and staff to understand what they expect from a welcome robot. Most users wanted the robot to greet visitors politely, provide basic information, be easy to use, look attractive, and work safely.
