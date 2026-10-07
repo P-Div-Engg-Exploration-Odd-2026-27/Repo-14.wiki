@@ -73,4 +73,6 @@ Give clear voice or display messages.
 14.Make visitors feel comfortable and welcomed
 
 
+# 3.4 Identifying Constraints
+
 
