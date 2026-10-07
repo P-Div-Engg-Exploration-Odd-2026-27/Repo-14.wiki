@@ -1,4 +1,4 @@
-# 2. Pertinent Information
+# 
 
 | OBJECTIVE | CONSTRAINTS | FUNCTION |
 |---|---|---|
