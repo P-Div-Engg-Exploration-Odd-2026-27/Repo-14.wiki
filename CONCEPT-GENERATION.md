@@ -36,5 +36,7 @@ Provide an emergency stop and error alerts (jammed dispenser, sensor fault)
 
 
 # 4.3 Morphological chart
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/ce9f7296-df92-4592-9a35-baa5a39c717a" />
+
 
 
