@@ -115,3 +115,44 @@ Provide an emergency stop and error alerts (jammed dispenser, sensor fault)
 
 
 # 3.5 Identify Constraints
+Physical and mechanical
+
+Hamper size and weight: the dispenser, tray, or arm must handle the heaviest hamper reliably
+Storage capacity: how many hampers it can hold before a refill
+Size and footprint: it must fit the entrance area without blocking foot traffic
+Dispensing height: reachable for adults, children, and wheelchair users
+
+Technical
+
+Response time: it should detect and greet a guest within 1 to 2 seconds
+Accuracy: avoid false triggers (staff walking past) and missed guests
+Battery life: enough for the full event, or a way to charge while running
+Connectivity: it should still work if Wi-Fi is weak or drops
+Processing limits of the board you use (Arduino, Raspberry Pi, etc.) for face recognition or voice
+
+Safety
+
+Moving parts must not injure fingers or children (limited force, guards, emergency stop)
+Stable base so it does not tip over in a crowd
+Safe electrical design (insulated wiring, no exposed contacts)
+
+Environmental
+
+Noise level: speech must be audible in a busy lobby, with no loud motors
+Lighting: cameras and sensors must work in both bright and dim spaces
+Indoor or outdoor use, which affects dust, heat, and rain protection
+
+Usability
+
+Simple interaction that needs no instructions
+Languages and accessibility (voice plus screen, large buttons)
+One hamper per guest, with no double-dispensing
+
+Privacy
+
+If you use face recognition or guest names, you need consent and secure handling of that data. A QR code or invitation code is a simpler alternative.
+
+Project constraints
+
+Budget, build time, and available components
+Ease of refilling and maintenance by non-technical staff
