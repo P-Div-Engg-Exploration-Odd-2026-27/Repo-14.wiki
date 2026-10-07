@@ -1,5 +1,5 @@
 # 5.1 Justification for score given
-: Justification for the Scores Given
+
 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 |---|---|---:|---|
