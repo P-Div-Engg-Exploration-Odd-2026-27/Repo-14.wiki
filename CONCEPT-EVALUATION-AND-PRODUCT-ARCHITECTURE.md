@@ -42,3 +42,4 @@
 
 
 # 5.3 Product Architecture
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/816bf163-49d6-46c7-86b9-fb90c4d4ace3" />
