@@ -83,4 +83,48 @@ Working principle: Input → Processing → Output. The sensor detects a visitor
 
 
 # 5.5 Interaction between subsystems
+# Activity 3: Interaction Details
+
+## Subsystem 1
+
+| Parameter | Subsystem 2 | Subsystem 3 |
+|---|---|---|
+| Spatial | Guest position | Gift holding position |
+| Data | Guest detection signal | Sending alert to offer gift |
+| Material | Electrical sensor signal | Electrical signal sensor |
+
+### Interaction Details
+- Detect guest and get alert signal to welcome and interaction system.
+- Detect guest position and alert themselves to offer gifts.
+- Send information detected by sensor to control unit.
+
+---
+
+## Subsystem 2
+
+| Parameter | Subsystem 1 | Subsystem 3 |
+|---|---|---|
+| Spatial | Guest position | Hold hamper and move it securely |
+| Data | Detection signal | Hamper offering command |
+| Material | Electrical signal | Electrical control signal |
+
+### Interaction Details
+- Coordinates the position of guest and hamper.
+- Initiates the gift-hamper offering sequence.
+- Activates the gift hamper offering mechanism and controls it.
+
+---
+
+## Subsystem 3
+
+| Parameter | Subsystem 1 | Subsystem 2 |
+|---|---|---|
+| Spatial | Guest position | Hamper position |
+| Data | Position information | Offering status |
+| Material | Electrical control signal | Electrical control signal |
+
+### Interaction Details
+- Gets information about guest position.
+- Ready to offer gift hamper.
+- After handing gifts to guest, it will return to its initial state.
 
