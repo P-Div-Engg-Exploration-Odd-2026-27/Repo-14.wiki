@@ -54,7 +54,21 @@ It should be easy to use and maintain.
 It should be safe for users.
 It should be low-cost and energy efficient.
 It should be portable and suitable for indoor use.
-
+The robot should automatically detect visitors.
+It should welcome visitors with a friendly voice message.
+It should provide basic information about the place.
+It should give directions to different rooms or locations.
+It should have a simple and attractive appearance.
+It should be easy for anyone to operate.
+It should respond quickly and accurately.
+It should have clear audio output.
+It should be safe to use around children and adults.
+It should be compact and easy to move.
+It should use low-cost and easily available components.
+It should be energy efficient.
+It should be easy to repair and maintain.
+It should work reliably for long periods.
+It should make visitors feel comfortable and welcomed.
 
 
 
