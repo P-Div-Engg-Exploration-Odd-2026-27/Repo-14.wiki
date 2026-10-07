@@ -64,4 +64,5 @@ Product Architecture Diagram
 
 Working principle: Input → Processing → Output. The sensor detects a visitor, the controller processes the signal, and the speaker plays a welcome message.
 
-I prefer this response
+
+# 5.4 Function Clustering
