@@ -1,4 +1,4 @@
-# 
+# need statement
 
 | Questions | Answers | Objective | Function | Constraint |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@
 | Is the battery rechargeable? | Yes, it is rechargeable | Yes | | |
 | Can the robot communicate with guests? | Yes, it certainly can | | Yes | |
 | What is the size of the motor? | Standard BO motor size | | | Yes |
-
+# 3.1
 
 
 
