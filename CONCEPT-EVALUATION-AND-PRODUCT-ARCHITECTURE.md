@@ -23,3 +23,6 @@
 | 4 | Portability | -5 | The conveyor, motor and additional components make the robot slightly larger and heavier. |
 | 4 | Use of standard parts | 6 | Uses commonly available servo motors, DC motors, sensors and electronic components. |
 | 4 | Cost | -6 | Requires additional motors, sensors and conveyor components, increasing overall cost. |
+
+
+# 5.2 Selected Design
