@@ -3,7 +3,9 @@ Concept Evaluation
 The Welcome Robot concept was evaluated based on the following factors:
 
 Functionality: Should greet visitors and provide basic information.
+
 Ease of Use: Simple interaction for users of different ages.
+
 Cost: Should be affordable and use easily available components.
 Safety: Should be safe for children, teachers, and visitors.
 Appearance: Should have a friendly, attractive, and modern design.
