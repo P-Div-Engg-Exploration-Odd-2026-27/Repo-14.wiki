@@ -81,3 +81,6 @@ Working principle: Input → Processing → Output. The sensor detects a visitor
 # 5.4 Function Clustering
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/beef8fff-47b7-420d-a27e-223b3b848941" />
 
+
+# 5.5 Interaction between subsystems
+
