@@ -112,3 +112,6 @@ Return to its base when idle or when the battery is low
 Log how many guests were welcomed and how many hampers were given out
 Alert the staff when hampers are running low or the battery is low
 Provide an emergency stop and error alerts (jammed dispenser, sensor fault)
+
+
+# 3.5 Identify Constraints
