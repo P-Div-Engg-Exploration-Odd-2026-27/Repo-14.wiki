@@ -42,4 +42,26 @@
 
 
 # 5.3 Product Architecture
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/816bf163-49d6-46c7-86b9-fb90c4d4ace3" />
+Product Architecture – Welcome Robot
+
+The product architecture of the Welcome Robot describes its main components and how they work together to welcome visitors.
+
+Input Unit: Detects visitors using sensors or receives input through buttons.
+
+Processing Unit: A microcontroller such as Arduino processes the input.
+
+Output Unit: A speaker gives welcome messages, while LEDs and a display provide visual information.
+
+Power Supply: Provides electrical power to the robot.
+
+Mechanical Structure: Includes the robot's body, head, base, and supporting frame.
+
+Software Unit: Controls the sensor, greeting message, and output functions.
+
+User Interaction Unit: Allows visitors to interact with the robot and receive information.
+
+Product Architecture Diagram
+
+Working principle: Input → Processing → Output. The sensor detects a visitor, the controller processes the signal, and the speaker plays a welcome message.
+
+I prefer this response
