@@ -43,6 +43,18 @@ Be lightweight and easy to move.
 Give clear voice or display messages.
 
 
+# 3.3 Identifying Client's Objectives
+dentify Client’s Requirements – Welcome Robot
+The robot should welcome visitors automatically.
+It should detect a person approaching.
+It should give a clear voice greeting.
+It should provide basic information or directions.
+It should have a simple, attractive, and friendly design.
+It should be easy to use and maintain.
+It should be safe for users.
+It should be low-cost and energy efficient.
+It should be portable and suitable for indoor use.
+
 
 
 
