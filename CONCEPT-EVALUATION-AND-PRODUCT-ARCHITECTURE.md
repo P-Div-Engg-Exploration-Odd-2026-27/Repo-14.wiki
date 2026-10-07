@@ -1,4 +1,6 @@
 PUGH CHART
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d0d0df6e-06c9-4bb3-a696-f54671dd25da" />
+
 # 5.1 Justification for score given
 
 
