@@ -1,6 +1,16 @@
 PUGH CHART
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d0d0df6e-06c9-4bb3-a696-f54671dd25da" />
+# Design Objectives and Concept Evaluation
 
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|---|---:|:---:|:---:|:---:|:---:|
+| Safety | 9 | + | + | Datum | + |
+| Ease of use | 7 | ++ | ++ | Datum | + |
+| Portability | 5 | - | - | Datum | - |
+| Use of standard parts | 6 | + | + | Datum | + |
+| Cost | 6 | + | ++ | Datum | - |
+| **Score (+)** | | **31** | **41** | **0** | **22** |
+| **Score (-)** | | **5** | **5** | **0** | **11** |
+| **Total** | | **26** | **36** | **0** | **11** |
 # 5.1 Justification for score given
 
 
